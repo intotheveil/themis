@@ -2,7 +2,7 @@
      CORE    (§0 §3 §4 §5 §6 §7 §9 §10) come from .zeus/kit/CLAUDE.core.md and are synced fleet-wide.
      PROJECT (§1 §2 §8 §11) come from this repo's .claude/CLAUDE.project.md and are yours.
      Edit a CORE section in the kit, not here, or the next sync will overwrite it.
-     Composed 2026-10-13T19:27:31.204Z for themis. -->
+     Composed 2026-12-21T13:04:48.872Z for themis. -->
 
 # PROJECT CONSTITUTION — themis
 
@@ -35,6 +35,16 @@
 
 4. **If you investigated something not in the brain** — the answer goes into BRAIN.md §2 (if it's a
    durable architectural fact) so it never has to be investigated again.
+
+5. **CLEAN UP BEFORE ENDING.** After the brain is written and the work is committed, remove what
+   this session left behind, following the fleet procedure in the `zeus` repo at
+   `.zeus/CLEANUP.md` (a sibling of this repo under the fleet root): scratch scripts, logs and
+   test outputs; backup and copy files; rejected generations; merged and clean worktrees you or
+   your agents created; leftovers in the Codex, Gemini, ComfyUI, Downloads and temp folders once
+   the final files are in the project; processes you started. Delete only what you created or
+   can prove is a duplicate, never another session's files, and never a file that exists nowhere
+   else. End the BRAIN.md §6 CHANGELOG entry with a `Cleanup:` line saying what was removed and
+   what was kept for the operator. A session with no `Cleanup:` line has not finished.
 
 **Why this is enforced, not suggested.** The failure mode this prevents: knowledge scattering
 across chats, lossy handovers when a chat gets too big, re-running investigation prompts that
